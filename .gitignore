@@ -1,0 +1,19 @@
+# Compiled binaries
+realtime-chat
+/server
+*.exe
+*.test
+*.out
+
+# Go coverage / build cache artifacts
+coverage.out
+coverage.html
+
+# Editor / OS files
+.DS_Store
+.idea/
+.vscode/
+
+# Local env files (secrets, config locali)
+.env
+.env.local
